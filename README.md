@@ -39,6 +39,17 @@ The prompt sent to the LLM is editable in settings. It must contain `{selected_t
 
 ## Development
 
+The quickest way to try the plugin in a vault:
+
+```bash
+./install.sh                  # installs into ./test-vault (created if missing)
+./install.sh /path/to/vault   # installs into an existing vault
+```
+
+This installs dependencies, copies the plugin into `<vault>/.obsidian/plugins/todo-breakdown`, installs the [hot-reload](https://github.com/pjeby/hot-reload) plugin so rebuilds are picked up automatically, and starts the watch build (Ctrl+C to stop). Enable both **Hot Reload** and **Todo Breakdown** in Obsidian's community plugin settings.
+
+Individual commands:
+
 ```bash
 npm install
 npm run dev    # watch build, outputs into test-vault/.obsidian/plugins/todo-breakdown
@@ -46,7 +57,7 @@ npm run build  # type-check + production build
 npm test       # run unit tests
 ```
 
-Set `TARGET_VAULT_PATH` to point the dev build at a different vault.
+Set `TARGET_VAULT_PATH` to point `npm run dev` at a different vault.
 
 ## License
 
