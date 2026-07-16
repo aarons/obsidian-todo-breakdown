@@ -1,0 +1,14 @@
+references
+
+# Build output
+main.js
+styles.css
+
+# Dependencies
+node_modules/
+
+# Local dev vault
+test-vault/
+
+# OS
+.DS_Store

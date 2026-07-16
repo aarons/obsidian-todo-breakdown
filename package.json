@@ -1,0 +1,31 @@
+{
+  "name": "todo-breakdown",
+  "version": "0.1.0",
+  "description": "An Obsidian plugin that breaks todos down into smaller, actionable tasks using an LLM.",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "obsidian",
+    "plugin",
+    "todo",
+    "tasks",
+    "ai",
+    "llm"
+  ],
+  "author": "Aaron Scott",
+  "license": "AGPL-3.0",
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "builtin-modules": "3.3.0",
+    "esbuild": "0.25.0",
+    "fs-extra": "^11.0.0",
+    "obsidian": "latest",
+    "tslib": "2.4.0",
+    "typescript": "4.7.4",
+    "vitest": "^4.1.10"
+  }
+}

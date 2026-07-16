@@ -1,0 +1,10 @@
+{
+	"id": "todo-breakdown",
+	"name": "Todo Breakdown",
+	"version": "0.1.0",
+	"minAppVersion": "1.5.7",
+	"description": "Break a selected todo into smaller, actionable subtasks using an LLM (local endpoint or OpenRouter).",
+	"author": "Aaron Scott",
+	"authorUrl": "https://github.com/aarons",
+	"isDesktopOnly": false
+}
